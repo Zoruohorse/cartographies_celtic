@@ -1268,5 +1268,170 @@
     "accessed_at": "2026-11-10",
     "location": "Bulletin « Celtic Interconnector - Cable Activities », mise à jour du 2 novembre 2026",
     "note": "Résumé factuel vérifié directement ; les fermetures ne doivent pas être assimilées à une interdiction sur l'ensemble du tracé."
+  },
+  {
+    "id": "evidence_celtic_20261207_2",
+    "type": "documented_summary",
+    "text": "Reprise du communiqué EirGrid du 3 décembre : stations sous tension, 700 MW futurs, 84 km protégés en Irlande et 97 km côté français dont protection proche de l'achèvement selon EirGrid ; exploitation commerciale prévue T4 2028. Pas une confirmation indépendante.",
+    "source_id": "source_celtic_20261207_2",
+    "source_ids": [
+      "source_celtic_20261207_2"
+    ],
+    "source_status": "qualified",
+    "published_at": "2026-12-03",
+    "accessed_at": null,
+    "location": "Classeur ligne 2, colonne F",
+    "verification": "texte_xlsx_et_index_web",
+    "topic": "construction"
+  },
+  {
+    "id": "evidence_celtic_20261207_3",
+    "type": "documented_summary",
+    "text": "EirGrid annonce le raccordement au réseau de Ballyadam et la mise sous tension d'Ar Merzher. Après essais, Ballyadam doit fournir du soutien de tension avant les échanges franco-irlandais. Cathal Marley et Darragh O'Brien saluent le jalon ; calendrier commercial T4 2028 maintenu. Deux campagnes de pose : 84 km ensouillés et protégés en Irlande, 97 km côté français dont protection proche de l'achèvement selon EirGrid. Nouvelle phase maritime en 2027 ; dernière tranche du fonds communautaire conditionnée aux flux d'Irlande vers la France.",
+    "source_id": "source_celtic_20261207_3",
+    "source_ids": [
+      "source_celtic_20261207_3"
+    ],
+    "source_status": "qualified",
+    "published_at": "2026-12-03",
+    "accessed_at": "2026-12-07",
+    "location": "Classeur ligne 3, colonne F",
+    "verification": "web_consulted_et_texte_xlsx",
+    "topic": "construction"
+  },
+  {
+    "id": "evidence_celtic_20261207_4",
+    "type": "documented_summary",
+    "text": "Synthèse des annonces EirGrid et Offshore Energy, non indépendante. Les formulations double mise en service et chantier sous-marin presque achevé ne prouvent ni exploitation commerciale ni achèvement global de la route maritime. Date exacte de publication non établie ; collecte le 6 décembre.",
+    "source_id": "source_celtic_20261207_4",
+    "source_ids": [
+      "source_celtic_20261207_4"
+    ],
+    "source_status": "qualified",
+    "published_at": null,
+    "accessed_at": null,
+    "location": "Classeur ligne 4, colonne F",
+    "verification": "texte_xlsx_non_reouvert",
+    "topic": "construction"
+  },
+  {
+    "id": "evidence_celtic_20261207_5",
+    "type": "documented_summary",
+    "text": "Rémi Courtial annonce la mise sous tension d'Ar Merzher et l'entrée en phase d'essais, en préparation de la mise en service de cette station début 2027 puis de l'interconnexion fin 2028. Date de l'annonce, pas nécessairement jour exact de mise sous tension. Version /ga/ retrouvée dans l'index, URL du fichier non ouverte directement.",
+    "source_id": "source_celtic_20261207_5",
+    "source_ids": [
+      "source_celtic_20261207_5"
+    ],
+    "source_status": "qualified",
+    "published_at": "2026-12-03",
+    "accessed_at": null,
+    "location": "Classeur ligne 5, colonne F",
+    "verification": "texte_xlsx_et_version_ga_indexee",
+    "topic": "construction"
+  },
+  {
+    "id": "evidence_celtic_20261207_cru",
+    "type": "documented_summary",
+    "text": "La CRU ordonne à EirGrid de prolonger les dispositifs TEG pour couvrir les déficits anticipés des hivers 2027/28 et 2028/29, avec accord ministériel. Le retard de Celtic est un facteur parmi d'autres (retards/annulations de nouvelles capacités, performance et indisponibilités). Coût additionnel estimé des options TEG : 229 M€ ; incidence tarifaire résidentielle annuelle estimée entre 0,79 et 14,96 € sur 2026/27–2029/30. Ni coût du câble ni montant intégralement imputable à Celtic. John Melvin défend la mesure transitoire.",
+    "source_id": "source_celtic_20261207_cru",
+    "source_ids": [
+      "source_celtic_20261207_cru"
+    ],
+    "source_status": "qualified",
+    "published_at": "2026-09-18",
+    "accessed_at": "2026-12-07",
+    "location": "Communiqué CRU du 18 septembre",
+    "verification": "web_consulted",
+    "topic": "security_of_supply"
+  },
+  {
+    "id": "evidence_celtic_20261207_7",
+    "type": "documented_summary",
+    "text": "Communiqué original EirGrid du 28 mai : achèvement et essais des 44 km terrestres HVAC/HVDC, derniers travaux à Claycastle, passage sous Ballyvergan Marsh, franchissements ferroviaires et fluviaux. Michael Behan, directeur financier, salue l'avancement et le travail des partenaires. La reprise du site Celtic est datée du 30 mai : aucun nouveau jalon de novembre.",
+    "source_id": "source_0067",
+    "source_ids": [
+      "source_0067"
+    ],
+    "source_status": "qualified",
+    "published_at": "2026-05-28",
+    "accessed_at": "2026-12-07",
+    "location": "Passage thématique qualifié",
+    "verification": "web_consulted",
+    "topic": "project_update"
+  },
+  {
+    "id": "evidence_celtic_20261207_marley",
+    "type": "documented_summary",
+    "text": "Cathal Marley, DG d’EirGrid, salue la mise sous tension et la coopération locale ; souligne la contribution anticipée au soutien de tension, la sécurité énergétique et l'intégration des renouvelables. Les remerciements ne mesurent pas l'adhésion de tous les riverains.",
+    "source_id": "source_celtic_20261207_3",
+    "source_ids": [
+      "source_celtic_20261207_3"
+    ],
+    "source_status": "qualified",
+    "published_at": "2026-12-03",
+    "accessed_at": "2026-12-07",
+    "location": "Passage thématique qualifié",
+    "verification": "web_consulted",
+    "topic": "project_update"
+  },
+  {
+    "id": "evidence_celtic_20261207_obrien",
+    "type": "documented_summary",
+    "text": "Darragh O'Brien, ministre du Climat, de l'Énergie et de l'Environnement, salue explicitement le projet, le soutien de tension avant pleine exploitation et les bénéfices attendus pour la sécurité d'approvisionnement et les renouvelables.",
+    "source_id": "source_celtic_20261207_3",
+    "source_ids": [
+      "source_celtic_20261207_3"
+    ],
+    "source_status": "qualified",
+    "published_at": "2026-12-03",
+    "accessed_at": "2026-12-07",
+    "location": "Passage thématique qualifié",
+    "verification": "web_consulted",
+    "topic": "project_update"
+  },
+  {
+    "id": "evidence_celtic_20261207_fund",
+    "type": "documented_summary",
+    "text": "La dernière tranche du Community Benefit Fund sera libérée après mise sous tension de l'interconnexion lorsque des flux d'Irlande vers la France seront effectifs. Aucun versement final ni date ferme constatés.",
+    "source_id": "source_celtic_20261207_3",
+    "source_ids": [
+      "source_celtic_20261207_3"
+    ],
+    "source_status": "qualified",
+    "published_at": "2026-12-03",
+    "accessed_at": "2026-12-07",
+    "location": "Passage thématique qualifié",
+    "verification": "web_consulted",
+    "topic": "project_update"
+  },
+  {
+    "id": "evidence_celtic_20261207_marine",
+    "type": "documented_summary",
+    "text": "EirGrid annonce 84 km ensouillés et protégés en Irlande et 97 km côté français dont protection proche de l'achèvement. RTE avait communiqué 98 km posés et une pause jusqu'au printemps 2027 ; chiffres et progression attribués. Pas de preuve de levée des deux restrictions de pêche résiduelles.",
+    "source_id": "source_celtic_20261207_3",
+    "source_ids": [
+      "source_celtic_20261207_3"
+    ],
+    "source_status": "qualified",
+    "published_at": "2026-12-03",
+    "accessed_at": "2026-12-07",
+    "location": "Passage thématique qualifié",
+    "verification": "web_consulted",
+    "topic": "project_update"
+  },
+  {
+    "id": "evidence_celtic_20261207_melvin",
+    "type": "documented_summary",
+    "text": "John Melvin, directeur Wholesale and Security of Supply de la CRU, défend le maintien temporaire des moyens TEG comme garde-fou jusqu'à l'arrivée de capacités pérennes, dont Celtic. Pas de position personnelle sur le tracé établie.",
+    "source_id": "source_celtic_20261207_cru",
+    "source_ids": [
+      "source_celtic_20261207_cru"
+    ],
+    "source_status": "qualified",
+    "published_at": "2026-09-18",
+    "accessed_at": "2026-12-07",
+    "location": "Passage thématique qualifié",
+    "verification": "web_consulted",
+    "topic": "project_update"
   }
 ]

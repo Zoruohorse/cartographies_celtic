@@ -2,12 +2,12 @@
   "id": "project_celtic",
   "title": "Cartographie interactive — Celtic Interconnector",
   "subtitle": "Interconnexion France–Irlande de 700 MW ; mise en service annoncée fin 2028 (sous réserve), pause des opérations maritimes françaises jusqu’au printemps 2027.",
-  "last_updated": "2026-11-10",
-  "data_notice": "Veille arrêtée au 10 novembre 2026 : distinction des preuves directement consultées, des extraits fournis par tableur et des sources historiques. Les annonces de travaux ne prouvent pas leur exécution. Référentiel différentiel contrôlé et ancienne documentation non sourcée retirée des relations qualifiées.",
+  "last_updated": "2026-12-07",
+  "data_notice": "Actualisé le 7 décembre 2026 : sept ressources Excel, dont une reprise de l'annonce EirGrid, une republication de mai et un doublon Aethra, plus une décision CRU complémentaire. Mise sous tension des stations distincte du soutien de tension après essais et des futurs flux commerciaux. Dates de publication et de collecte séparées ; chiffres maritimes 97/98 km attribués.",
   "griefs": [
     {
       "title": "⏱️ Décalage de la mise en service",
-      "text": "EirGrid annonce une mise en service prévisionnelle au quatrième trimestre 2028. Des conditions maritimes et de protection du câble rendent l'échéance conditionnelle.",
+      "text": "EirGrid maintient le 3 décembre l'objectif commercial T4 2028. La mise sous tension des stations constitue une étape distincte : essais, soutien de tension local puis futurs échanges internationaux.",
       "evidence_ids": [
         "evidence_0115",
         "evidence_0116",
@@ -17,30 +17,36 @@
         "evidence_0120",
         "evidence_0114",
         "evidence_0167",
-        "evidence_0158"
+        "evidence_0158",
+        "evidence_celtic_20261207_3",
+        "evidence_celtic_20261207_5"
       ],
       "source_ids": [
         "source_0031",
         "source_0038",
         "source_0062",
-        "source_0054"
+        "source_0054",
+        "source_celtic_20261207_3",
+        "source_celtic_20261207_5"
       ]
     },
     {
       "title": "⚓ Pause des opérations en mer côté français",
-      "text": "La pose et la protection ne se confondent pas : après 98 km posés côté français, les opérations d'ensouillage sont suspendues jusqu'au printemps 2027 selon le reportage transmis.",
+      "text": "RTE avait annoncé 98 km posés et une pause de l'ensouillage jusqu'au printemps 2027. EirGrid cite 97 km et une protection en voie d'achèvement le 3 décembre. Ne pas déduire une reprise générale, ni une fin du chantier maritime.",
       "evidence_ids": [
         "evidence_0104",
         "evidence_0105",
         "evidence_0106",
         "evidence_0173",
-        "evidence_0167"
+        "evidence_0167",
+        "evidence_celtic_20261207_marine"
       ],
       "source_ids": [
         "source_0018",
         "source_0021",
         "source_0064",
-        "source_0062"
+        "source_0062",
+        "source_celtic_20261207_3"
       ]
     },
     {
@@ -62,7 +68,7 @@
     },
     {
       "title": "💳 Consommateurs irlandais",
-      "text": "Les retards risquent de différer les bénéfices d'échanges pour les consommateurs ; le montant de surcoûts tarifaires éventuels relève des décisions de régulation, et n'est pas acquis.",
+      "text": "La CRU estime à 229 M€ le coût additionnel de prolongation de moyens temporaires de secours, avec impact tarifaire résidentiel estimé de 0,79 à 14,96 €/an selon l'année tarifaire. Le retard de Celtic est un facteur parmi d'autres, pas l'intégralité du coût.",
       "evidence_ids": [
         "evidence_0115",
         "evidence_0116",
@@ -73,18 +79,20 @@
         "evidence_0144",
         "evidence_0145",
         "evidence_0175",
-        "evidence_0172"
+        "evidence_0172",
+        "evidence_celtic_20261207_cru"
       ],
       "source_ids": [
         "source_0031",
         "source_0049",
         "source_0057",
-        "source_0062"
+        "source_0062",
+        "source_celtic_20261207_cru"
       ]
     },
     {
       "title": "⚡ Dépendance au gaz et sécurité d’approvisionnement",
-      "text": "Les experts cités soulignent la dépendance irlandaise aux importations de gaz et l’intérêt d’une liaison bidirectionnelle avec la France.",
+      "text": "La CRU identifie plusieurs causes des risques de déficit de capacité, dont le retard de Celtic, et prolonge les moyens temporaires pour les hivers 2027/28 et 2028/29. Le soutien de tension local ne fournit pas encore les 700 MW d'échanges transfrontaliers.",
       "evidence_ids": [
         "evidence_0115",
         "evidence_0116",
@@ -93,12 +101,16 @@
         "evidence_0119",
         "evidence_0120",
         "evidence_0110",
-        "evidence_0172"
+        "evidence_0172",
+        "evidence_celtic_20261207_cru",
+        "evidence_celtic_20261207_3"
       ],
       "source_ids": [
         "source_0031",
         "source_0032",
-        "source_0062"
+        "source_0062",
+        "source_celtic_20261207_cru",
+        "source_celtic_20261207_3"
       ]
     },
     {
@@ -143,17 +155,20 @@
     },
     {
       "title": "🤝 Retombées locales et solidarité territoriale",
-      "text": "EirGrid mobilise un fonds communautaire annoncé à 2,4 M€ ; l’organisation de contributions est distinguée d’une approbation du projet par chaque bénéficiaire.",
+      "text": "Le fonds communautaire annoncé à 2,4 M€ accompagne les territoires. Sa dernière tranche est conditionnée aux flux d'Irlande vers la France ; aucun versement final ni adhésion unanime des bénéficiaires établi.",
       "evidence_ids": [
         "evidence_0123",
         "evidence_0124",
         "evidence_0186",
-        "evidence_0168"
+        "evidence_0168",
+        "evidence_celtic_20261207_fund",
+        "evidence_celtic_20261207_marley"
       ],
       "source_ids": [
         "source_0041",
         "source_0045",
-        "source_0067"
+        "source_0067",
+        "source_celtic_20261207_3"
       ]
     },
     {
@@ -168,13 +183,16 @@
     }
   ],
   "vigilance": [
-    "Calendrier : EirGrid prévoit officiellement le T4 2028, mais les campagnes de pose et d’ensouillage demeurent exposées aux contraintes de mer. D’anciennes pages RTE mentionnent encore le printemps 2028 et doivent être lues comme des estimations datées.",
+    "Calendrier : EirGrid maintient le T4 2028 commercial le 3 décembre. La station française est prévue début 2027 après essais ; ni date ferme ni échange commercial déjà réalisé.",
     "Coûts : la référence régulatoire de 2022 s’établit à 1 482 M€ (hors provisions), tandis que la BEI donne un coût d’ensemble de 1,623 Md€ en novembre 2022. Les projections de 2,1 à 2,8 Md€ avancées par Alan McSweeney ne sont pas un budget final arrêté.",
     "Financement : la subvention européenne CEF de 530,7 M€ est distincte d’une enveloppe de 800 M€ de financement bancaire. L'affirmation figurant dans une ressource agrégée selon laquelle la Région Bretagne apporte 400 M€ n'est pas étayée et ne doit pas être reprise.",
     "Positions : Jennifer Whitmore soutient la nécessité de l’interconnexion ; Alan McSweeney critique ses coûts, non son existence. Uplift et sa campagne s’opposent aux data centers, sans preuve d’opposition au câble.",
-    "Maritime : la pose, la protection par ensouillage et la réparation ponctuelle de câbles sont des opérations distinctes ; la pause française jusqu’au printemps 2027 n’emporte pas l’arrêt du projet tout entier.",
+    "Maritime : pose, ensouillage, protection et réparation sont distincts. RTE cite 98 km et une pause jusqu'au printemps 2027 ; EirGrid cite 97 km et une protection presque achevée. Suivre la reprise réelle en 2027.",
     "Gouvernance et marché : le portage conjoint RTE–EirGrid et le couplage européen des marchés sont documentés ; l’idée que la Bretagne n’exercerait aucun contrôle ou financerait directement 400 M€ reste une thèse éditoriale non vérifiée.",
-    "Pêche et navigation en Irlande : les deux secteurs d'exclusion temporaires annoncés le 2 novembre 2026 ne doivent pas être confondus avec une fermeture générale du tracé ; suivre l'achèvement de l'ensouillage en 2027."
+    "Pêche et navigation en Irlande : les deux secteurs d'exclusion temporaires annoncés le 2 novembre 2026 ne doivent pas être confondus avec une fermeture générale du tracé ; suivre l'achèvement de l'ensouillage en 2027.",
+    "Soutien de tension : la mise sous tension de Ballyadam et Ar Merzher ne démontre ni mise en service commerciale du câble ni fourniture effective de 700 MW. Suivre la fin des essais et les services de réseau effectivement disponibles.",
+    "Sécurité irlandaise : 229 M€ est le coût additionnel estimé de prolongation TEG, non le surcoût Celtic. La CRU indique d'autres causes de déficit ; ne pas attribuer l'impact tarifaire uniquement au câble.",
+    "Fonds communautaire : dernière tranche conditionnée aux flux d'Irlande vers la France, sans versement final établi ni échéance précise."
   ],
   "source_descriptions": [
     "news.google.com : Agrégateur / reprise de presse. Source de nombreuses reprises d’articles du corpus.",
@@ -191,12 +209,16 @@
     "Révolution Énergétique : Média énergie. Article sur le début de pose côté français et le coût du projet.",
     "ABP / Agence Bretagne Presse : Média breton. Article de 2019 sur la concertation et commentaires de lecteurs.",
     "Capital.fr : Média économique. Mention du contrat Assystem / CIDAC.",
-    "Cork Chamber / EirGrid communication : Source institutionnelle / économique locale. Relais des financements communautaires accordés en East Cork."
+    "Cork Chamber / EirGrid communication : Source institutionnelle / économique locale. Relais des financements communautaires accordés en East Cork.",
+    "EirGrid / Celtic Interconnector (3 décembre) : mise sous tension et calendrier ; reprises Offshore Energy et Vos Actualités non indépendantes.",
+    "CRU (18 septembre) : décision de prolongation TEG et estimation de coûts distincts du budget de Celtic."
   ],
   "vigilance_evidence_ids": [
     [
       "evidence_0167",
-      "evidence_0173"
+      "evidence_0173",
+      "evidence_celtic_20261207_3",
+      "evidence_celtic_20261207_5"
     ],
     [
       "evidence_0165",
@@ -213,7 +235,8 @@
     ],
     [
       "evidence_0173",
-      "evidence_0167"
+      "evidence_0167",
+      "evidence_celtic_20261207_marine"
     ],
     [
       "evidence_0159",
@@ -222,6 +245,16 @@
     ],
     [
       "evidence_0195"
+    ],
+    [
+      "evidence_celtic_20261207_3",
+      "evidence_celtic_20261207_5"
+    ],
+    [
+      "evidence_celtic_20261207_cru"
+    ],
+    [
+      "evidence_celtic_20261207_fund"
     ]
   ],
   "documented_project_updates": [
@@ -255,6 +288,28 @@
       "text": "La campagne 2026 d'ensouillage/protection en eaux irlandaises est annoncée achevée au 2 novembre ; deux zones demeurent temporairement fermées jusqu'à l'achèvement des protections envisagé en 2027.",
       "evidence_ids": [
         "evidence_0195"
+      ]
+    },
+    {
+      "title": "Mise sous tension des deux stations",
+      "text": "Annoncée le 3 décembre ; soutien de tension local après essais et mise en service commerciale T4 2028 distincte.",
+      "evidence_ids": [
+        "evidence_celtic_20261207_3",
+        "evidence_celtic_20261207_5"
+      ]
+    },
+    {
+      "title": "Conséquences du retard sur la sécurité irlandaise",
+      "text": "Décision CRU du 18 septembre : prolongation de moyens temporaires, facteurs multiples ; 229 M€ de coût estimé non imputable entièrement à Celtic.",
+      "evidence_ids": [
+        "evidence_celtic_20261207_cru"
+      ]
+    },
+    {
+      "title": "Qualification rétrospective des 44 km terrestres",
+      "text": "Le communiqué du 28 mai est repris en novembre ; conservation du jalon historique et datation de Michael Behan.",
+      "evidence_ids": [
+        "evidence_celtic_20261207_7"
       ]
     }
   ],
@@ -625,6 +680,35 @@
         "evidence_relation_0089"
       ],
       "method": "Comparaison à la base arrêtée au 2026-11-03 ; seuls nouveaux faits et corrections de traçabilité étayés. Pages Le Télégramme reprises uniquement depuis le tableur."
+    },
+    {
+      "date": "2026-12-07",
+      "input": "MAJ - Celtic - 07-12-2026.xlsx",
+      "reviewed": 7,
+      "source_ids": [
+        "source_celtic_20261207_2",
+        "source_celtic_20261207_3",
+        "source_celtic_20261207_4",
+        "source_celtic_20261207_5",
+        "source_0067",
+        "source_0071",
+        "source_celtic_20261207_cru"
+      ],
+      "evidence_ids": [
+        "evidence_celtic_20261207_2",
+        "evidence_celtic_20261207_3",
+        "evidence_celtic_20261207_4",
+        "evidence_celtic_20261207_5",
+        "evidence_celtic_20261207_7",
+        "evidence_0193",
+        "evidence_celtic_20261207_cru",
+        "evidence_celtic_20261207_marley",
+        "evidence_celtic_20261207_obrien",
+        "evidence_celtic_20261207_fund",
+        "evidence_celtic_20261207_marine",
+        "evidence_celtic_20261207_melvin"
+      ],
+      "method": "Dédoublonnage des reprises et distinction entre dates de publication, annonces, opérations et prévisions ; vérification EirGrid et CRU."
     }
   ]
 }

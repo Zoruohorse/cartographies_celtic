@@ -4,7 +4,7 @@
     "type": "project",
     "name": "Celtic Interconnector",
     "short_name": "Celtic Interconnector",
-    "description": "Projet d’interconnexion électrique sous-marine entre la France et l’Irlande.",
+    "description": "Interconnexion HVDC franco-irlandaise 700 MW ; mise sous tension des deux stations annoncée le 3 décembre 2026, essais et soutien de tension local distincts des futurs échanges commerciaux (T4 2028).",
     "roles": [
       {
         "label": "Projet central"
@@ -13,7 +13,7 @@
     "categories": [
       "project"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0001",
@@ -84,7 +84,7 @@
     "type": "person",
     "name": "Darragh O’Brien",
     "short_name": "Darragh O’Brien",
-    "description": "Energy Minister",
+    "description": "Ministre irlandais du Climat, de l’Énergie et de l’Environnement",
     "roles": [
       {
         "label": "Energy Minister"
@@ -93,7 +93,7 @@
     "categories": [
       "elus-fav"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0006",
@@ -157,7 +157,7 @@
     "categories": [
       "orgs"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0010",
@@ -173,7 +173,7 @@
     "categories": [
       "orgs"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0011",
@@ -189,7 +189,7 @@
     "categories": [
       "porteurs"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0012",
@@ -205,7 +205,7 @@
     "categories": [
       "porteurs"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0013",
@@ -237,7 +237,7 @@
     "categories": [
       "porteurs"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0015",
@@ -493,7 +493,7 @@
     "categories": [
       "orgs"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0031",
@@ -1008,12 +1008,12 @@
     "type": "person",
     "name": "Michael Behan",
     "short_name": "Michael Behan",
-    "description": "Directeur financier d’EirGrid ; rend compte des progrès du chantier en 2025.",
+    "description": "Directeur financier d’EirGrid",
     "roles": [],
     "categories": [
       "porteurs"
     ],
-    "updated_at": "2026-11-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0043",
@@ -1086,5 +1086,37 @@
       "elus-fav"
     ],
     "updated_at": "2026-11-02"
+  },
+  {
+    "id": "actor_celtic_20261207_marley",
+    "type": "person",
+    "name": "Cathal Marley",
+    "short_name": "Cathal Marley",
+    "description": "Directeur général d’EirGrid ; salue le 3 décembre le jalon de Ballyadam, le soutien de tension avant les échanges franco-irlandais et la coopération territoriale.",
+    "roles": [
+      {
+        "label": "Directeur général d’EirGrid"
+      }
+    ],
+    "categories": [
+      "porteurs"
+    ],
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_celtic_20261207_melvin",
+    "type": "person",
+    "name": "John Melvin",
+    "short_name": "John Melvin",
+    "description": "Directeur Wholesale and Security of Supply à la CRU ; défend le 18 septembre le maintien des moyens de secours temporaires pendant l'attente de capacités pérennes, dont Celtic. Aucun avis personnel sur le tracé établi.",
+    "roles": [
+      {
+        "label": "Directeur Wholesale and Security of Supply de la CRU"
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "updated_at": "2026-12-07"
   }
 ]

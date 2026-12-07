@@ -724,5 +724,70 @@
     "status": "qualified",
     "access": "Bulletin maritime consulté directement ; confirmation de la clôture de la phase 2026 de protection en eaux irlandaises et restrictions résiduelles.",
     "discovered_at": "2026-11-10"
+  },
+  {
+    "id": "source_celtic_20261207_2",
+    "title": "Both converter stations energized for 700 MW Ireland-France interconnector",
+    "publisher": "Offshore Energy",
+    "author": "Nadja Skopljak",
+    "published_at": "2026-12-03",
+    "url": "https://www.offshore-energy.biz/2026/12/03/both-converter-stations-energized-for-700-mw-ireland-france-interconnector",
+    "source_type": "press",
+    "status": "qualified",
+    "verification": "texte_xlsx_et_index_web",
+    "access": "texte_xlsx_et_index_web",
+    "provenance": "MAJ - Celtic - 07-12-2026.xlsx ligne 2"
+  },
+  {
+    "id": "source_celtic_20261207_3",
+    "title": "Celtic Interconnector to strengthen Irish grid as east Cork converter station connects to national electricity grid",
+    "publisher": "EirGrid",
+    "author": null,
+    "published_at": "2026-12-03",
+    "url": "https://www.eirgrid.ie/news/celtic-interconnector-strengthen-irish-grid-east-cork-converter-station-connects-national",
+    "source_type": "institutional",
+    "status": "qualified",
+    "verification": "web_consulted_et_texte_xlsx",
+    "access": "web_consulted_et_texte_xlsx",
+    "provenance": "MAJ - Celtic - 07-12-2026.xlsx ligne 3"
+  },
+  {
+    "id": "source_celtic_20261207_4",
+    "title": "La Bretagne sous tension pour la première connexion Irlande-Europe grâce à Celtic Interconnector",
+    "publisher": "Vos Actualités",
+    "author": null,
+    "published_at": null,
+    "url": "https://www.vosactualites.com/2026/12/bretagne-connexion-irlande-europe-celtic-interconnector/",
+    "source_type": "press",
+    "status": "qualified",
+    "verification": "texte_xlsx_non_reouvert",
+    "access": "texte_xlsx_non_reouvert",
+    "provenance": "MAJ - Celtic - 07-12-2026.xlsx ligne 4"
+  },
+  {
+    "id": "source_celtic_20261207_5",
+    "title": "Mise sous tension de la station de conversion : phase majeure du projet !",
+    "publisher": "Celtic Interconnector / RTE",
+    "author": null,
+    "published_at": "2026-12-03",
+    "url": "https://www.celticinterconnector.eu/mise-sous-tension-de-la-station-de-conversion-phase-majeure-du-projet/",
+    "source_type": "institutional",
+    "status": "qualified",
+    "verification": "texte_xlsx_et_version_ga_indexee",
+    "access": "texte_xlsx_et_version_ga_indexee",
+    "provenance": "MAJ - Celtic - 07-12-2026.xlsx ligne 5"
+  },
+  {
+    "id": "source_celtic_20261207_cru",
+    "title": "Temporary Emergency Generation Arrangements Retained to Support Electricity Security of Supply",
+    "publisher": "Commission for Regulation of Utilities (CRU)",
+    "author": null,
+    "published_at": "2026-09-18",
+    "url": "https://www.cru.ie/about-us/news/temporary-emergency-generation-arrangements-retained-to-support-electricity-security-of-supply/",
+    "source_type": "institutional",
+    "status": "qualified",
+    "verification": "web_consulted",
+    "access": "web_consulted",
+    "provenance": "Recherche complémentaire du 7 décembre 2026"
   }
 ]

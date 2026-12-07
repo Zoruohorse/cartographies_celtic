@@ -1,129 +1,5 @@
 [
   {
-    "id": "timeline_celtic_actor_0001",
-    "actor_id": "actor_0001",
-    "event_type": "first_documented_appearance",
-    "date": null,
-    "date_precision": "unknown",
-    "status": "undated",
-    "scope": "direct",
-    "category": "elus-opp",
-    "stance": "neutral",
-    "source_ids": [],
-    "evidence_ids": [],
-    "confidence": "low",
-    "date_basis": "Pas de date de publication fiable dans les preuves actuellement rattachées ; exclu du graphique.",
-    "summary": "Fianna Fáil TD pour Wexford/Wicklow",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_celtic_actor_0002",
-    "actor_id": "actor_0002",
-    "event_type": "first_documented_appearance",
-    "date": "2026-04-28",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "elus-fav",
-    "stance": "favorable",
-    "source_ids": [
-      "source_0052"
-    ],
-    "evidence_ids": [
-      "evidence_0153"
-    ],
-    "confidence": "medium",
-    "date_basis": "Premier repère de publication exploitable relié à cet acteur dans les preuves ; ce n'est pas nécessairement sa première expression publique.",
-    "summary": "Jennifer Whitmore qualifie l'interconnexion avec la France de nécessaire pour exporter et importer de l'électricité, et interpelle le gouvernement sur son retard ; elle ne s'oppose pas au câble.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_celtic_actor_0003",
-    "actor_id": "actor_0003",
-    "event_type": "first_documented_appearance",
-    "date": "2026-05-10",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "elus-fav",
-    "stance": "neutral",
-    "source_ids": [
-      "source_0054"
-    ],
-    "evidence_ids": [
-      "evidence_0155"
-    ],
-    "confidence": "medium",
-    "date_basis": "Premier repère de publication exploitable relié à cet acteur dans les preuves ; ce n'est pas nécessairement sa première expression publique.",
-    "summary": "Roderic O’Gorman sollicite du ministre Darragh O’Brien une mise à jour de l'avancement de Celtic ; le fait de poser cette question ne constitue ni un soutien ni une opposition au projet.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_celtic_actor_0004",
-    "actor_id": "actor_0004",
-    "event_type": "first_documented_appearance",
-    "date": "2022-11-25",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "elus-fav",
-    "stance": "favorable",
-    "source_ids": [
-      "source_0069"
-    ],
-    "evidence_ids": [
-      "evidence_0156"
-    ],
-    "confidence": "medium",
-    "date_basis": "Premier repère de publication exploitable relié à cet acteur dans les preuves ; ce n'est pas nécessairement sa première expression publique.",
-    "summary": "Micheál Martin, alors Taoiseach, salue avec ses homologues français et irlandais les accords techniques et financiers signés pour la construction de Celtic le 25 novembre 2022.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_celtic_actor_0005",
-    "actor_id": "actor_0005",
-    "event_type": "first_documented_appearance",
-    "date": "2026-05-10",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "elus-fav",
-    "stance": "neutral",
-    "source_ids": [
-      "source_0054"
-    ],
-    "evidence_ids": [
-      "evidence_0158"
-    ],
-    "confidence": "medium",
-    "date_basis": "Premier repère de publication exploitable relié à cet acteur dans les preuves ; ce n'est pas nécessairement sa première expression publique.",
-    "summary": "Darragh O’Brien indique que les difficultés des fonds marins et de la protection du câble ont ralenti les travaux et que la mise en service est désormais envisagée au dernier trimestre 2028.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_celtic_actor_0006",
-    "actor_id": "actor_0006",
-    "event_type": "first_documented_appearance",
-    "date": null,
-    "date_precision": "unknown",
-    "status": "undated",
-    "scope": "direct",
-    "category": "elus-fav",
-    "stance": "neutral",
-    "source_ids": [],
-    "evidence_ids": [],
-    "confidence": "low",
-    "date_basis": "Pas de date de publication fiable dans les preuves actuellement rattachées ; exclu du graphique.",
-    "summary": "Minister of State",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
     "id": "timeline_celtic_actor_0007",
     "actor_id": "actor_0007",
     "event_type": "first_documented_appearance",
@@ -168,39 +44,69 @@
     "is_media": false
   },
   {
-    "id": "timeline_celtic_actor_0009",
-    "actor_id": "actor_0009",
+    "id": "timeline_celtic_actor_0030",
+    "actor_id": "actor_0030",
     "event_type": "first_documented_appearance",
-    "date": null,
-    "date_precision": "unknown",
-    "status": "undated",
+    "date": "2022-11-10",
+    "date_precision": "day",
+    "status": "confirmed",
     "scope": "direct",
     "category": "orgs",
-    "stance": "neutral",
-    "source_ids": [],
-    "evidence_ids": [],
-    "confidence": "low",
-    "date_basis": "Pas de date de publication fiable dans les preuves actuellement rattachées ; exclu du graphique.",
-    "summary": "Administrateur / accompagnateur de fonds",
+    "stance": "favorable",
+    "source_ids": [
+      "source_0063"
+    ],
+    "evidence_ids": [
+      "evidence_0165"
+    ],
+    "confidence": "medium",
+    "date_basis": "Premier repère de publication exploitable relié à cet acteur dans les preuves ; ce n'est pas nécessairement sa première expression publique.",
+    "summary": "La CRE et son homologue CRU ont confirmé le 3 novembre 2022 la poursuite du Celtic Interconnector malgré la hausse de son coût de référence à 1 482 M€ ; il s'agit d'une décision régulatoire et non d'un coût final.",
     "is_aggregate": false,
     "is_media": false
   },
   {
-    "id": "timeline_celtic_actor_0010",
-    "actor_id": "actor_0010",
+    "id": "timeline_celtic_actor_0038",
+    "actor_id": "actor_0038",
     "event_type": "first_documented_appearance",
-    "date": null,
-    "date_precision": "unknown",
-    "status": "undated",
+    "date": "2022-11-10",
+    "date_precision": "day",
+    "status": "confirmed",
     "scope": "direct",
     "category": "orgs",
-    "stance": "neutral",
-    "source_ids": [],
-    "evidence_ids": [],
-    "confidence": "low",
-    "date_basis": "Pas de date de publication fiable dans les preuves actuellement rattachées ; exclu du graphique.",
-    "summary": "Acteurs locaux bénéficiaires",
-    "is_aggregate": true,
+    "stance": "favorable",
+    "source_ids": [
+      "source_0063"
+    ],
+    "evidence_ids": [
+      "evidence_0165"
+    ],
+    "confidence": "medium",
+    "date_basis": "Premier repère de publication exploitable relié à cet acteur dans les preuves ; ce n'est pas nécessairement sa première expression publique.",
+    "summary": "La CRE et son homologue CRU ont confirmé le 3 novembre 2022 la poursuite du Celtic Interconnector malgré la hausse de son coût de référence à 1 482 M€ ; il s'agit d'une décision régulatoire et non d'un coût final.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_celtic_actor_0004",
+    "actor_id": "actor_0004",
+    "event_type": "first_documented_appearance",
+    "date": "2022-11-25",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "elus-fav",
+    "stance": "favorable",
+    "source_ids": [
+      "source_0069"
+    ],
+    "evidence_ids": [
+      "evidence_0156"
+    ],
+    "confidence": "medium",
+    "date_basis": "Premier repère de publication exploitable relié à cet acteur dans les preuves ; ce n'est pas nécessairement sa première expression publique.",
+    "summary": "Micheál Martin, alors Taoiseach, salue avec ses homologues français et irlandais les accords techniques et financiers signés pour la construction de Celtic le 25 novembre 2022.",
+    "is_aggregate": false,
     "is_media": false
   },
   {
@@ -248,42 +154,68 @@
     "is_media": false
   },
   {
-    "id": "timeline_celtic_actor_0013",
-    "actor_id": "actor_0013",
+    "id": "timeline_celtic_actor_0028",
+    "actor_id": "actor_0028",
     "event_type": "first_documented_appearance",
-    "date": null,
-    "date_precision": "unknown",
-    "status": "undated",
+    "date": "2022-11-25",
+    "date_precision": "day",
+    "status": "confirmed",
     "scope": "direct",
-    "category": "porteurs",
+    "category": "orgs",
     "stance": "favorable",
-    "source_ids": [],
-    "evidence_ids": [],
-    "confidence": "low",
-    "date_basis": "Pas de date de publication fiable dans les preuves actuellement rattachées ; exclu du graphique.",
-    "summary": "Directeur général (division gestion infrastructures RTE)",
+    "source_ids": [
+      "source_0060"
+    ],
+    "evidence_ids": [
+      "evidence_0164"
+    ],
+    "confidence": "medium",
+    "date_basis": "Premier repère de publication exploitable relié à cet acteur dans les preuves ; ce n'est pas nécessairement sa première expression publique.",
+    "summary": "La BEI distingue une subvention CEF de 530,7 M€, un financement bancaire de 800 M€ (BEI, Danske Bank, BNP, Barclays) et 404 M€ apportés par RTE. Les montants de 530,7 et 800 M€ ne décrivent pas la même nature de financement.",
     "is_aggregate": false,
     "is_media": false
   },
   {
-    "id": "timeline_celtic_actor_0014",
-    "actor_id": "actor_0014",
+    "id": "timeline_celtic_actor_0046",
+    "actor_id": "actor_0046",
     "event_type": "first_documented_appearance",
-    "date": "2026-06-17",
+    "date": "2022-11-25",
     "date_precision": "day",
     "status": "confirmed",
     "scope": "direct",
-    "category": "porteurs",
+    "category": "elus-fav",
     "stance": "favorable",
     "source_ids": [
-      "source_0021"
+      "source_0058"
     ],
     "evidence_ids": [
-      "evidence_0106"
+      "evidence_0191"
     ],
     "confidence": "medium",
     "date_basis": "Premier repère de publication exploitable relié à cet acteur dans les preuves ; ce n'est pas nécessairement sa première expression publique.",
-    "summary": "Rémi Courtial indique que le navire Calypso a posé 98 km de câble sous-marin côté français au printemps 2026, campagne achevée mi-mai, et que les travaux terrestres devaient être achevés fin 2026.",
+    "summary": "Agnès Pannier-Runacher soutient publiquement l'accord financier et industriel franco-irlandais sur Celtic, qu'elle présente comme contribuant à la sécurité d'approvisionnement et à la transition énergétique.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_celtic_actor_0048",
+    "actor_id": "actor_0048",
+    "event_type": "first_documented_appearance",
+    "date": "2022-11-25",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "elus-fav",
+    "stance": "favorable",
+    "source_ids": [
+      "source_0069"
+    ],
+    "evidence_ids": [
+      "evidence_0192"
+    ],
+    "confidence": "medium",
+    "date_basis": "Premier repère de publication exploitable relié à cet acteur dans les preuves ; ce n'est pas nécessairement sa première expression publique.",
+    "summary": "Eamon Ryan, ministre irlandais, salue les accords de réalisation de l'interconnexion et son intérêt pour les importations et exportations d'énergie renouvelable.",
     "is_aggregate": false,
     "is_media": false
   },
@@ -332,6 +264,28 @@
     "is_media": false
   },
   {
+    "id": "timeline_celtic_actor_0041",
+    "actor_id": "actor_0041",
+    "event_type": "first_documented_appearance",
+    "date": "2023-11-02",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "porteurs",
+    "stance": "favorable",
+    "source_ids": [
+      "source_0044"
+    ],
+    "evidence_ids": [
+      "evidence_0125"
+    ],
+    "confidence": "medium",
+    "date_basis": "Premier repère de publication exploitable relié à cet acteur dans les preuves ; ce n'est pas nécessairement sa première expression publique.",
+    "summary": "Michael Mahon, directeur des infrastructures d’EirGrid, défend le projet pour la sécurité d’approvisionnement et la réduction possible des prix de l’électricité, à l’occasion du démarrage des travaux à Knockraha.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
     "id": "timeline_celtic_actor_0017",
     "actor_id": "actor_0017",
     "event_type": "first_documented_appearance",
@@ -354,38 +308,46 @@
     "is_media": false
   },
   {
-    "id": "timeline_celtic_actor_0018",
-    "actor_id": "actor_0018",
+    "id": "timeline_celtic_actor_0025",
+    "actor_id": "actor_0025",
     "event_type": "first_documented_appearance",
-    "date": null,
-    "date_precision": "unknown",
-    "status": "undated",
+    "date": "2026-03-26",
+    "date_precision": "day",
+    "status": "confirmed",
     "scope": "direct",
     "category": "porteurs",
-    "stance": "favorable",
-    "source_ids": [],
-    "evidence_ids": [],
-    "confidence": "low",
-    "date_basis": "Pas de date de publication fiable dans les preuves actuellement rattachées ; exclu du graphique.",
-    "summary": "Groupe français de BTP",
+    "stance": "neutral",
+    "source_ids": [
+      "source_0064"
+    ],
+    "evidence_ids": [
+      "evidence_0187"
+    ],
+    "confidence": "medium",
+    "date_basis": "Premier repère de publication exploitable relié à cet acteur dans les preuves ; ce n'est pas nécessairement sa première expression publique.",
+    "summary": "La campagne de câblage entre la France et l'Irlande mobilise Nexans, Van Oord et les navires décrits par Mer et Marine ; les campagnes de pose et d'ensouillage doivent être distinguées.",
     "is_aggregate": false,
     "is_media": false
   },
   {
-    "id": "timeline_celtic_actor_0019",
-    "actor_id": "actor_0019",
+    "id": "timeline_celtic_actor_0002",
+    "actor_id": "actor_0002",
     "event_type": "first_documented_appearance",
-    "date": null,
-    "date_precision": "unknown",
-    "status": "undated",
+    "date": "2026-04-28",
+    "date_precision": "day",
+    "status": "confirmed",
     "scope": "direct",
-    "category": "porteurs",
+    "category": "elus-fav",
     "stance": "favorable",
-    "source_ids": [],
-    "evidence_ids": [],
-    "confidence": "low",
-    "date_basis": "Pas de date de publication fiable dans les preuves actuellement rattachées ; exclu du graphique.",
-    "summary": "Directeur général de NGE",
+    "source_ids": [
+      "source_0052"
+    ],
+    "evidence_ids": [
+      "evidence_0153"
+    ],
+    "confidence": "medium",
+    "date_basis": "Premier repère de publication exploitable relié à cet acteur dans les preuves ; ce n'est pas nécessairement sa première expression publique.",
+    "summary": "Jennifer Whitmore qualifie l'interconnexion avec la France de nécessaire pour exporter et importer de l'électricité, et interpelle le gouvernement sur son retard ; elle ne s'oppose pas au câble.",
     "is_aggregate": false,
     "is_media": false
   },
@@ -500,24 +462,282 @@
     "is_media": false
   },
   {
-    "id": "timeline_celtic_actor_0025",
-    "actor_id": "actor_0025",
+    "id": "timeline_celtic_actor_0003",
+    "actor_id": "actor_0003",
     "event_type": "first_documented_appearance",
-    "date": "2026-03-26",
+    "date": "2026-05-10",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "elus-fav",
+    "stance": "neutral",
+    "source_ids": [
+      "source_0054"
+    ],
+    "evidence_ids": [
+      "evidence_0155"
+    ],
+    "confidence": "medium",
+    "date_basis": "Premier repère de publication exploitable relié à cet acteur dans les preuves ; ce n'est pas nécessairement sa première expression publique.",
+    "summary": "Roderic O’Gorman sollicite du ministre Darragh O’Brien une mise à jour de l'avancement de Celtic ; le fait de poser cette question ne constitue ni un soutien ni une opposition au projet.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_celtic_actor_0005",
+    "actor_id": "actor_0005",
+    "event_type": "first_documented_appearance",
+    "date": "2026-05-10",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "elus-fav",
+    "stance": "favorable",
+    "source_ids": [
+      "source_0054"
+    ],
+    "evidence_ids": [
+      "evidence_0158"
+    ],
+    "confidence": "medium",
+    "date_basis": "Premier repère de publication exploitable relié à cet acteur dans les preuves ; ce n'est pas nécessairement sa première expression publique.",
+    "summary": "Darragh O’Brien indique que les difficultés des fonds marins et de la protection du câble ont ralenti les travaux et que la mise en service est désormais envisagée au dernier trimestre 2028.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_celtic_actor_0042",
+    "actor_id": "actor_0042",
+    "event_type": "first_documented_appearance",
+    "date": "2026-05-28",
     "date_precision": "day",
     "status": "confirmed",
     "scope": "direct",
     "category": "porteurs",
-    "stance": "neutral",
+    "stance": "favorable",
     "source_ids": [
-      "source_0064"
+      "source_0067"
     ],
     "evidence_ids": [
-      "evidence_0187"
+      "evidence_celtic_20261207_7"
+    ],
+    "confidence": "high",
+    "date_basis": "Date du communiqué original EirGrid, première occurrence datable actuellement rattachée.",
+    "summary": "Michael Behan, directeur financier d'EirGrid, salue le 28 mai 2026 l'achèvement et les essais des 44 km terrestres et la coopération des équipes, partenaires et communautés. Aucun nouveau jalon de novembre déduit de la republication.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_celtic_actor_0031",
+    "actor_id": "actor_0031",
+    "event_type": "first_documented_appearance",
+    "date": "2026-06-08",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "opposants",
+    "stance": "neutral",
+    "source_ids": [
+      "source_0057"
+    ],
+    "evidence_ids": [
+      "evidence_0163"
     ],
     "confidence": "medium",
     "date_basis": "Premier repère de publication exploitable relié à cet acteur dans les preuves ; ce n'est pas nécessairement sa première expression publique.",
-    "summary": "La campagne de câblage entre la France et l'Irlande mobilise Nexans, Van Oord et les navires décrits par Mer et Marine ; les campagnes de pose et d'ensouillage doivent être distinguées.",
+    "summary": "Alan McSweeney estime dans une analyse personnelle que le coût final pourrait se situer entre 2,1 et 2,8 Md€ ; c'est une projection critique de la gestion et des surcoûts, non un budget approuvé ni une opposition au principe de l'interconnexion.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_celtic_actor_0014",
+    "actor_id": "actor_0014",
+    "event_type": "first_documented_appearance",
+    "date": "2026-06-17",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "porteurs",
+    "stance": "favorable",
+    "source_ids": [
+      "source_0021"
+    ],
+    "evidence_ids": [
+      "evidence_0106"
+    ],
+    "confidence": "medium",
+    "date_basis": "Premier repère de publication exploitable relié à cet acteur dans les preuves ; ce n'est pas nécessairement sa première expression publique.",
+    "summary": "Rémi Courtial indique que le navire Calypso a posé 98 km de câble sous-marin côté français au printemps 2026, campagne achevée mi-mai, et que les travaux terrestres devaient être achevés fin 2026.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_actor_celtic_20261207_melvin",
+    "actor_id": "actor_celtic_20261207_melvin",
+    "event_type": "first_documented_appearance",
+    "date": "2026-09-18",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "context",
+    "category": "orgs",
+    "stance": "unknown",
+    "source_ids": [
+      "source_celtic_20261207_cru"
+    ],
+    "evidence_ids": [
+      "evidence_celtic_20261207_melvin"
+    ],
+    "confidence": "high",
+    "date_basis": "Date de publication du communiqué primaire, non première implication historique.",
+    "summary": "Directeur Wholesale and Security of Supply à la CRU ; défend le 18 septembre le maintien des moyens de secours temporaires pendant l'attente de capacités pérennes, dont Celtic. Aucun avis personnel sur le tracé établi.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_actor_celtic_20261207_marley",
+    "actor_id": "actor_celtic_20261207_marley",
+    "event_type": "first_documented_appearance",
+    "date": "2026-12-03",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "porteurs",
+    "stance": "favorable",
+    "source_ids": [
+      "source_celtic_20261207_3"
+    ],
+    "evidence_ids": [
+      "evidence_celtic_20261207_marley"
+    ],
+    "confidence": "high",
+    "date_basis": "Date de publication du communiqué primaire, non première implication historique.",
+    "summary": "Directeur général d’EirGrid ; salue le 3 décembre le jalon de Ballyadam, le soutien de tension avant les échanges franco-irlandais et la coopération territoriale.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_celtic_actor_0001",
+    "actor_id": "actor_0001",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "direct",
+    "category": "elus-opp",
+    "stance": "neutral",
+    "source_ids": [],
+    "evidence_ids": [],
+    "confidence": "low",
+    "date_basis": "Pas de date de publication fiable dans les preuves actuellement rattachées ; exclu du graphique.",
+    "summary": "Fianna Fáil TD pour Wexford/Wicklow",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_celtic_actor_0006",
+    "actor_id": "actor_0006",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "direct",
+    "category": "elus-fav",
+    "stance": "neutral",
+    "source_ids": [],
+    "evidence_ids": [],
+    "confidence": "low",
+    "date_basis": "Pas de date de publication fiable dans les preuves actuellement rattachées ; exclu du graphique.",
+    "summary": "Minister of State",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_celtic_actor_0009",
+    "actor_id": "actor_0009",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "direct",
+    "category": "orgs",
+    "stance": "neutral",
+    "source_ids": [],
+    "evidence_ids": [],
+    "confidence": "low",
+    "date_basis": "Pas de date de publication fiable dans les preuves actuellement rattachées ; exclu du graphique.",
+    "summary": "Administrateur / accompagnateur de fonds",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_celtic_actor_0010",
+    "actor_id": "actor_0010",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "direct",
+    "category": "orgs",
+    "stance": "neutral",
+    "source_ids": [],
+    "evidence_ids": [],
+    "confidence": "low",
+    "date_basis": "Pas de date de publication fiable dans les preuves actuellement rattachées ; exclu du graphique.",
+    "summary": "Acteurs locaux bénéficiaires",
+    "is_aggregate": true,
+    "is_media": false
+  },
+  {
+    "id": "timeline_celtic_actor_0013",
+    "actor_id": "actor_0013",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "direct",
+    "category": "porteurs",
+    "stance": "favorable",
+    "source_ids": [],
+    "evidence_ids": [],
+    "confidence": "low",
+    "date_basis": "Pas de date de publication fiable dans les preuves actuellement rattachées ; exclu du graphique.",
+    "summary": "Directeur général (division gestion infrastructures RTE)",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_celtic_actor_0018",
+    "actor_id": "actor_0018",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "direct",
+    "category": "porteurs",
+    "stance": "favorable",
+    "source_ids": [],
+    "evidence_ids": [],
+    "confidence": "low",
+    "date_basis": "Pas de date de publication fiable dans les preuves actuellement rattachées ; exclu du graphique.",
+    "summary": "Groupe français de BTP",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_celtic_actor_0019",
+    "actor_id": "actor_0019",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "direct",
+    "category": "porteurs",
+    "stance": "favorable",
+    "source_ids": [],
+    "evidence_ids": [],
+    "confidence": "low",
+    "date_basis": "Pas de date de publication fiable dans les preuves actuellement rattachées ; exclu du graphique.",
+    "summary": "Directeur général de NGE",
     "is_aggregate": false,
     "is_media": false
   },
@@ -558,28 +778,6 @@
     "is_media": false
   },
   {
-    "id": "timeline_celtic_actor_0028",
-    "actor_id": "actor_0028",
-    "event_type": "first_documented_appearance",
-    "date": "2022-11-25",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "orgs",
-    "stance": "favorable",
-    "source_ids": [
-      "source_0060"
-    ],
-    "evidence_ids": [
-      "evidence_0164"
-    ],
-    "confidence": "medium",
-    "date_basis": "Premier repère de publication exploitable relié à cet acteur dans les preuves ; ce n'est pas nécessairement sa première expression publique.",
-    "summary": "La BEI distingue une subvention CEF de 530,7 M€, un financement bancaire de 800 M€ (BEI, Danske Bank, BNP, Barclays) et 404 M€ apportés par RTE. Les montants de 530,7 et 800 M€ ne décrivent pas la même nature de financement.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
     "id": "timeline_celtic_actor_0029",
     "actor_id": "actor_0029",
     "event_type": "first_documented_appearance",
@@ -594,50 +792,6 @@
     "confidence": "low",
     "date_basis": "Pas de date de publication fiable dans les preuves actuellement rattachées ; exclu du graphique.",
     "summary": "Agence exécutive européenne",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_celtic_actor_0030",
-    "actor_id": "actor_0030",
-    "event_type": "first_documented_appearance",
-    "date": "2022-11-10",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "orgs",
-    "stance": "favorable",
-    "source_ids": [
-      "source_0063"
-    ],
-    "evidence_ids": [
-      "evidence_0165"
-    ],
-    "confidence": "medium",
-    "date_basis": "Premier repère de publication exploitable relié à cet acteur dans les preuves ; ce n'est pas nécessairement sa première expression publique.",
-    "summary": "La CRE et son homologue CRU ont confirmé le 3 novembre 2022 la poursuite du Celtic Interconnector malgré la hausse de son coût de référence à 1 482 M€ ; il s'agit d'une décision régulatoire et non d'un coût final.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_celtic_actor_0031",
-    "actor_id": "actor_0031",
-    "event_type": "first_documented_appearance",
-    "date": "2026-06-08",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "opposants",
-    "stance": "neutral",
-    "source_ids": [
-      "source_0057"
-    ],
-    "evidence_ids": [
-      "evidence_0163"
-    ],
-    "confidence": "medium",
-    "date_basis": "Premier repère de publication exploitable relié à cet acteur dans les preuves ; ce n'est pas nécessairement sa première expression publique.",
-    "summary": "Alan McSweeney estime dans une analyse personnelle que le coût final pourrait se situer entre 2,1 et 2,8 Md€ ; c'est une projection critique de la gestion et des surcoûts, non un budget approuvé ni une opposition au principe de l'interconnexion.",
     "is_aggregate": false,
     "is_media": false
   },
@@ -750,28 +904,6 @@
     "is_media": false
   },
   {
-    "id": "timeline_celtic_actor_0038",
-    "actor_id": "actor_0038",
-    "event_type": "first_documented_appearance",
-    "date": "2022-11-10",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "orgs",
-    "stance": "favorable",
-    "source_ids": [
-      "source_0063"
-    ],
-    "evidence_ids": [
-      "evidence_0165"
-    ],
-    "confidence": "medium",
-    "date_basis": "Premier repère de publication exploitable relié à cet acteur dans les preuves ; ce n'est pas nécessairement sa première expression publique.",
-    "summary": "La CRE et son homologue CRU ont confirmé le 3 novembre 2022 la poursuite du Celtic Interconnector malgré la hausse de son coût de référence à 1 482 M€ ; il s'agit d'une décision régulatoire et non d'un coût final.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
     "id": "timeline_celtic_actor_0039",
     "actor_id": "actor_0039",
     "event_type": "first_documented_appearance",
@@ -804,46 +936,6 @@
     "confidence": "low",
     "date_basis": "Pas de date de publication fiable dans les preuves actuellement rattachées ; exclu du graphique.",
     "summary": "Président du directoire de RTE lors de la signature d’un protocole de coopération avec EirGrid.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_celtic_actor_0041",
-    "actor_id": "actor_0041",
-    "event_type": "first_documented_appearance",
-    "date": "2023-11-02",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "porteurs",
-    "stance": "favorable",
-    "source_ids": [
-      "source_0044"
-    ],
-    "evidence_ids": [
-      "evidence_0125"
-    ],
-    "confidence": "medium",
-    "date_basis": "Premier repère de publication exploitable relié à cet acteur dans les preuves ; ce n'est pas nécessairement sa première expression publique.",
-    "summary": "Michael Mahon, directeur des infrastructures d’EirGrid, défend le projet pour la sécurité d’approvisionnement et la réduction possible des prix de l’électricité, à l’occasion du démarrage des travaux à Knockraha.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_celtic_actor_0042",
-    "actor_id": "actor_0042",
-    "event_type": "first_documented_appearance",
-    "date": null,
-    "date_precision": "unknown",
-    "status": "undated",
-    "scope": "direct",
-    "category": "porteurs",
-    "stance": "favorable",
-    "source_ids": [],
-    "evidence_ids": [],
-    "confidence": "low",
-    "date_basis": "Pas de date de publication fiable dans les preuves actuellement rattachées ; exclu du graphique.",
-    "summary": "Directeur financier d’EirGrid ; rend compte des progrès du chantier en 2025.",
     "is_aggregate": false,
     "is_media": false
   },
@@ -902,28 +994,6 @@
     "is_media": false
   },
   {
-    "id": "timeline_celtic_actor_0046",
-    "actor_id": "actor_0046",
-    "event_type": "first_documented_appearance",
-    "date": "2022-11-25",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "elus-fav",
-    "stance": "favorable",
-    "source_ids": [
-      "source_0058"
-    ],
-    "evidence_ids": [
-      "evidence_0191"
-    ],
-    "confidence": "medium",
-    "date_basis": "Premier repère de publication exploitable relié à cet acteur dans les preuves ; ce n'est pas nécessairement sa première expression publique.",
-    "summary": "Agnès Pannier-Runacher soutient publiquement l'accord financier et industriel franco-irlandais sur Celtic, qu'elle présente comme contribuant à la sécurité d'approvisionnement et à la transition énergétique.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
     "id": "timeline_celtic_actor_0047",
     "actor_id": "actor_0047",
     "event_type": "first_documented_appearance",
@@ -938,28 +1008,6 @@
     "confidence": "low",
     "date_basis": "Pas de date de publication fiable dans les preuves actuellement rattachées ; exclu du graphique.",
     "summary": "Responsable Nexans PWR-Transmission cité dans le communiqué sur le lancement de la campagne française.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_celtic_actor_0048",
-    "actor_id": "actor_0048",
-    "event_type": "first_documented_appearance",
-    "date": "2022-11-25",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "elus-fav",
-    "stance": "favorable",
-    "source_ids": [
-      "source_0069"
-    ],
-    "evidence_ids": [
-      "evidence_0192"
-    ],
-    "confidence": "medium",
-    "date_basis": "Premier repère de publication exploitable relié à cet acteur dans les preuves ; ce n'est pas nécessairement sa première expression publique.",
-    "summary": "Eamon Ryan, ministre irlandais, salue les accords de réalisation de l'interconnexion et son intérêt pour les importations et exportations d'énergie renouvelable.",
     "is_aggregate": false,
     "is_media": false
   }

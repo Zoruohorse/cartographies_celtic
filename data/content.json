@@ -1,6 +1,6 @@
 {
-  "project_status": "Après 98 km de câbles posés côté français, l'ensouillage français est annoncé en pause jusqu'au printemps 2027 ; campagne 2026 de protection en eaux irlandaises déclarée terminée, avec deux zones encore restreintes. EirGrid maintient une échéance prévisionnelle au T4 2028.",
-  "project_summary": "Liaison HVDC de 700 MW (575 km dont environ 500 km maritimes), portée par RTE et EirGrid. Les difficultés de protection et les campagnes en mer conditionnent la poursuite du calendrier, sans nouvelle annonce de report définitif dans le lot.",
+  "project_status": "Au 7 décembre 2026 : mise sous tension des deux stations annoncée le 3 décembre ; soutien de tension local après essais et mise en service de la station française prévue début 2027. Campagnes maritimes en 2027 ; échanges commerciaux prévus au T4 2028. L'interconnexion n'est pas encore pleinement opérationnelle.",
+  "project_summary": "Interconnexion HVDC de 700 MW, environ 575 km dont 500 km sous-marins. RTE et EirGrid annoncent l'entrée en phase d'essais des stations et une contribution anticipée au soutien de tension local ; le calendrier maritime et la sécurité d'approvisionnement irlandaise demeurent des enjeux.",
   "fact_sheet": [
     {
       "id": "celtic_fact_001",
@@ -23,29 +23,33 @@
     {
       "id": "celtic_fact_003",
       "label": "Pose française 2026",
-      "value": "98 km",
-      "qualifier": "Câble posé au printemps 2026 ; la protection de ces câbles constitue une étape distincte.",
+      "value": "98 km (RTE) / 97 km (EirGrid)",
+      "qualifier": "Deux chiffres de pose rapportés en 2026, non harmonisés ; ensouillage/protection distincts. EirGrid annonce leur quasi-achèvement côté français le 3 décembre, sans confirmation de reprise complète des travaux.",
       "evidence_ids": [
         "evidence_0106",
-        "evidence_0104"
+        "evidence_0104",
+        "evidence_celtic_20261207_marine"
       ]
     },
     {
       "id": "celtic_fact_004",
       "label": "Pose irlandaise antérieure",
       "value": "84 km",
-      "qualifier": "Segment de pose mentionné par la communication d'EirGrid ; ne vaut pas achèvement de la protection sur toute la route.",
+      "qualifier": "84 km posés, annoncés ensouillés et protégés par EirGrid le 3 décembre ; ne démontre ni protection de toute la route maritime ni levée des restrictions résiduelles.",
       "evidence_ids": [
-        "evidence_0108"
+        "evidence_0108",
+        "evidence_celtic_20261207_marine"
       ]
     },
     {
       "id": "celtic_fact_005",
       "label": "Échéance d'exploitation",
       "value": "T4 2028 (prévision)",
-      "qualifier": "Dernière échéance d'EirGrid documentée ; susceptible d'évoluer.",
+      "qualifier": "T4 2028 confirmé comme prévision commerciale le 3 décembre, distinct de la mise en service de chaque station.",
       "evidence_ids": [
-        "evidence_0167"
+        "evidence_0167",
+        "evidence_celtic_20261207_3",
+        "evidence_celtic_20261207_5"
       ]
     },
     {
@@ -73,6 +77,43 @@
       "qualifier": "Restrictions partielles annoncées le 2 novembre 2026 ; finalisation prévue en 2027.",
       "evidence_ids": [
         "evidence_0195"
+      ]
+    },
+    {
+      "id": "celtic_fact_20261207_stations",
+      "label": "Stations de conversion",
+      "value": "Ballyadam et Ar Merzher mises sous tension",
+      "qualifier": "Annonce du 3 décembre. Soutien de tension local après essais ; pas de flux commerciaux France–Irlande.",
+      "evidence_ids": [
+        "evidence_celtic_20261207_3",
+        "evidence_celtic_20261207_5"
+      ]
+    },
+    {
+      "id": "celtic_fact_20261207_land",
+      "label": "Câbles terrestres irlandais",
+      "value": "44 km HVAC/HVDC",
+      "qualifier": "Achèvement et essais confirmés le 28 mai 2026 ; la collecte de novembre est une republication.",
+      "evidence_ids": [
+        "evidence_celtic_20261207_7"
+      ]
+    },
+    {
+      "id": "celtic_fact_20261207_tegs",
+      "label": "Mesures temporaires de sécurité irlandaises",
+      "value": "229 M€ estimés (options TEG)",
+      "qualifier": "CRU, 18 septembre : coût additionnel de la prolongation des moyens temporaires ; retard Celtic parmi plusieurs facteurs. Ce n'est pas un coût de l'interconnexion.",
+      "evidence_ids": [
+        "evidence_celtic_20261207_cru"
+      ]
+    },
+    {
+      "id": "celtic_fact_20261207_fund",
+      "label": "Dernière tranche du fonds communautaire",
+      "value": "Conditionnée aux premiers flux d’Irlande vers la France",
+      "qualifier": "Pas de versement final constaté ni échéance ferme.",
+      "evidence_ids": [
+        "evidence_celtic_20261207_fund"
       ]
     }
   ],
@@ -147,6 +188,17 @@
       ]
     },
     {
+      "id": "celtic_milestone_20261207_cru",
+      "date": "2026-09-18",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Prolongation des moyens de secours irlandais décidée par la CRU",
+      "details": "Risques de déficit de capacité pendant les hivers 2027/28 et 2028/29 ; retard de Celtic parmi plusieurs facteurs. Coût additionnel des options TEG estimé à 229 M€.",
+      "evidence_ids": [
+        "evidence_celtic_20261207_cru"
+      ]
+    },
+    {
       "id": "celtic_milestone_007",
       "date": "2026-09-30",
       "period_precision": "day",
@@ -192,6 +244,40 @@
       ]
     },
     {
+      "id": "celtic_milestone_20261207_stations",
+      "date": "2026-12-03",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Mise sous tension des stations de conversion annoncée",
+      "details": "Raccordement de Ballyadam au réseau irlandais et mise sous tension d'Ar Merzher. Date de communication, non nécessairement jour exact des opérations. Essais et soutien de tension distincts des échanges commerciaux.",
+      "evidence_ids": [
+        "evidence_celtic_20261207_3",
+        "evidence_celtic_20261207_5"
+      ]
+    },
+    {
+      "id": "celtic_milestone_20261207_marine",
+      "date": "2027",
+      "period_precision": "year",
+      "status": "forecast",
+      "title": "Nouvelle phase de travaux maritimes prévue en 2027",
+      "details": "Calendrier annoncé par EirGrid le 3 décembre, sous réserve d'exécution ; ne pas assimiler à l'achèvement de tous les câbles.",
+      "evidence_ids": [
+        "evidence_celtic_20261207_marine"
+      ]
+    },
+    {
+      "id": "celtic_milestone_20261207_ar_merzh",
+      "date": "2027-01-01",
+      "period_precision": "quarter",
+      "status": "forecast",
+      "title": "Mise en service de la station française envisagée début 2027",
+      "details": "Début 2027 annoncé par Rémi Courtial ; le T1 sert de repère indicatif, aucune date ferme.",
+      "evidence_ids": [
+        "evidence_celtic_20261207_5"
+      ]
+    },
+    {
       "id": "celtic_milestone_011",
       "date": "2027-03-01",
       "period_precision": "month",
@@ -215,5 +301,5 @@
     }
   ],
   "methodology": "Jalons liés à des preuves traçables ; la date de publication peut être distincte de la date du fait. Les prévisions et repères de saison/trimestre ne sont jamais présentés comme dates fermes.",
-  "last_updated": "2026-11-10"
+  "last_updated": "2026-12-07"
 }

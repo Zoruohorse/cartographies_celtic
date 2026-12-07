@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-07",
+  "workbook": "MAJ - Celtic - 07-12-2026.xlsx",
+  "sha256": "dbd508d980b319afd809df51b95b5f791076106559b41dba4c21f8263a1e3adc",
+  "before": {
+    "entities": 71,
+    "claims": 45,
+    "evidence": 92,
+    "relations": 116,
+    "sources": 56,
+    "dated": 25,
+    "undated": 23,
+    "milestones": 12,
+    "facts": 8,
+    "griefs": 9,
+    "vigilance": 7
+  },
+  "after": {
+    "entities": 73,
+    "claims": 47,
+    "evidence": 103,
+    "relations": 121,
+    "sources": 61,
+    "dated": 28,
+    "undated": 22,
+    "milestones": 16,
+    "facts": 12,
+    "griefs": 9,
+    "vigilance": 10
+  },
+  "resources_reviewed": 7,
+  "review": [
+    {
+      "excel_row": 2,
+      "origin": "xlsx",
+      "title": "Both converter stations energized for 700 MW Ireland-France interconnector",
+      "url": "https://www.offshore-energy.biz/2026/12/03/both-converter-stations-energized-for-700-mw-ireland-france-interconnector",
+      "published_at": "2026-12-03",
+      "source_id": "source_celtic_20261207_2",
+      "evidence_id": "evidence_celtic_20261207_2",
+      "disposition": "reprise éditoriale non indépendante",
+      "summary": "Reprise du communiqué EirGrid du 3 décembre : stations sous tension, 700 MW futurs, 84 km protégés en Irlande et 97 km côté français dont protection proche de l'achèvement selon EirGrid ; exploitation commerciale prévue T4 2028. Pas une confirmation indépendante."
+    },
+    {
+      "excel_row": 3,
+      "origin": "xlsx",
+      "title": "Celtic Interconnector to strengthen Irish grid as east Cork converter station connects to national electricity grid",
+      "url": "https://www.eirgrid.ie/news/celtic-interconnector-strengthen-irish-grid-east-cork-converter-station-connects-national",
+      "published_at": "2026-12-03",
+      "source_id": "source_celtic_20261207_3",
+      "evidence_id": "evidence_celtic_20261207_3",
+      "disposition": "nouvelle référence",
+      "summary": "EirGrid annonce le raccordement au réseau de Ballyadam et la mise sous tension d'Ar Merzher. Après essais, Ballyadam doit fournir du soutien de tension avant les échanges franco-irlandais. Cathal Marley et Darragh O'Brien saluent le jalon ; calendrier commercial T4 2028 maintenu. Deux campagnes de pose : 84 km ensouillés et protégés en Irlande, 97 km côté français dont protection proche de l'achèvement selon EirGrid. Nouvelle phase maritime en 2027 ; dernière tranche du fonds communautaire conditionnée aux flux d'Irlande vers la France."
+    },
+    {
+      "excel_row": 4,
+      "origin": "xlsx",
+      "title": "La Bretagne sous tension pour la première connexion Irlande-Europe grâce à Celtic Interconnector",
+      "url": "https://www.vosactualites.com/2026/12/bretagne-connexion-irlande-europe-celtic-interconnector/",
+      "published_at": null,
+      "source_id": "source_celtic_20261207_4",
+      "evidence_id": "evidence_celtic_20261207_4",
+      "disposition": "reprise éditoriale non indépendante",
+      "summary": "Synthèse des annonces EirGrid et Offshore Energy, non indépendante. Les formulations double mise en service et chantier sous-marin presque achevé ne prouvent ni exploitation commerciale ni achèvement global de la route maritime. Date exacte de publication non établie ; collecte le 6 décembre."
+    },
+    {
+      "excel_row": 5,
+      "origin": "xlsx",
+      "title": "Mise sous tension de la station de conversion : phase majeure du projet !",
+      "url": "https://www.celticinterconnector.eu/mise-sous-tension-de-la-station-de-conversion-phase-majeure-du-projet/",
+      "published_at": "2026-12-03",
+      "source_id": "source_celtic_20261207_5",
+      "evidence_id": "evidence_celtic_20261207_5",
+      "disposition": "nouvelle référence",
+      "summary": "Rémi Courtial annonce la mise sous tension d'Ar Merzher et l'entrée en phase d'essais, en préparation de la mise en service de cette station début 2027 puis de l'interconnexion fin 2028. Date de l'annonce, pas nécessairement jour exact de mise sous tension. Version /ga/ retrouvée dans l'index, URL du fichier non ouverte directement."
+    },
+    {
+      "excel_row": 6,
+      "origin": "xlsx",
+      "title": "Celtic Interconnector to strengthen Irish grid as east Cork converter station connects to national electricity grid",
+      "url": "https://www.celticinterconnector.eu/celtic-interconnector-to-strengthen-irish-grid-as-east-cork-converter-station-connects-to-national-electricity-grid/",
+      "published_at": "2026-12-03",
+      "source_id": "source_celtic_20261207_3",
+      "evidence_id": "evidence_celtic_20261207_3",
+      "disposition": "reprise du communiqué original ligne 3",
+      "summary": "Même communiqué que ligne 3, mêmes déclarations et chiffres ; rattaché à l'original."
+    },
+    {
+      "excel_row": 7,
+      "origin": "xlsx",
+      "title": "Celtic Interconnector reaches major milestone with onshore cable works complete",
+      "url": "https://www.celticinterconnector.eu/celtic-interconnector-reaches-major-milestone-with-onshore-cable-works-complete/",
+      "published_at": "2026-05-30",
+      "source_id": "source_0067",
+      "evidence_id": "evidence_celtic_20261207_7",
+      "disposition": "republication ancienne : original source_0067, preuve complétée",
+      "summary": "Reprise du communiqué EirGrid du 28 mai 2026 ; version indexée datée du 30 mai et mise à jour le 3 décembre. La collecte du 30 novembre n'est pas la date du fait. 44 km HVAC/HVDC irlandais posés, raccordés et testés ; derniers travaux à Claycastle Beach et passage sous Ballyvergan Marsh. Michael Behan salue le chantier."
+    },
+    {
+      "excel_row": 8,
+      "origin": "xlsx",
+      "title": "L’Aethra, un navire spécialiste de la pose de câbles sous-marins, en escale à Brest",
+      "url": "https://www.letelegramme.fr/finistere/brest-29200/laethra-un-navire-specialiste-de-la-pose-de-cables-sous-marins-en-escale-a-brest-7150950.php",
+      "published_at": "2026-11-02",
+      "source_id": "source_0071",
+      "evidence_id": "evidence_0193",
+      "disposition": "doublon exact : preuve historique conservée",
+      "summary": "Article déjà référencé source_0071 et evidence_0193. Escale technique le 1er novembre après passage au large de Cléder ; pas de contrat ou de prestation précise attestée."
+    },
+    {
+      "excel_row": null,
+      "origin": "web",
+      "title": "Temporary Emergency Generation Arrangements Retained to Support Electricity Security of Supply",
+      "url": "https://www.cru.ie/about-us/news/temporary-emergency-generation-arrangements-retained-to-support-electricity-security-of-supply/",
+      "published_at": "2026-09-18",
+      "source_id": "source_celtic_20261207_cru",
+      "evidence_id": "evidence_celtic_20261207_cru",
+      "disposition": "source complémentaire",
+      "summary": "La CRU ordonne à EirGrid de prolonger les dispositifs TEG pour couvrir les déficits anticipés des hivers 2027/28 et 2028/29, avec accord ministériel. Le retard de Celtic est un facteur parmi d'autres (retards/annulations de nouvelles capacités, performance et indisponibilités). Coût additionnel estimé des options TEG : 229 M€ ; incidence tarifaire résidentielle annuelle estimée entre 0,79 et 14,96 € sur 2026/27–2029/30. Ni coût du câble ni montant intégralement imputable à Celtic. John Melvin défend la mesure transitoire."
+    }
+  ],
+  "updatedActors": 8,
+  "newActors": [
+    "actor_celtic_20261207_marley",
+    "actor_celtic_20261207_melvin"
+  ],
+  "limitations": [
+    "Reprises Offshore Energy et Vos Actualités non indépendantes ; ligne 6 rattachée à l'original EirGrid ; ligne 7 rattachée à l'original du 28 mai ; ligne 8 déjà référencée.",
+    "La page française du site Celtic n'a pas pu être ouverte directement, texte du classeur corroboré par version /ga/ indexée ; date de publication du 3 décembre, non date précise de mise sous tension.",
+    "Les 97 et 98 km restent attribués. Aucun achèvement global maritime ni levée des restrictions de pêche déduit.",
+    "Le soutien de tension après essais est distinct de la mise en service commerciale ; début 2027 indicatif. Coût TEG non assimilé à un dépassement du projet.",
+    "Contrôles structurels réalisés en JavaScript ; validateur Python étendu aux jalons et dates au jour ou au mois, non exécuté ; navigateur et déploiement non testés."
+  ]
+}

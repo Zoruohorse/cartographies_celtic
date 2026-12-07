@@ -76,16 +76,18 @@
     "project_id": "project_celtic",
     "claim_type": "position",
     "topic": "position_globale",
-    "value": "neutral",
-    "summary": "Institutionnel / explicatif sur les difficultés structurelles.",
+    "value": "favorable",
+    "summary": "Darragh O’Brien, ministre irlandais du Climat, de l’Énergie et de l’Environnement, salue explicitement le jalon du 3 décembre et les bénéfices attendus de Celtic pour l'interconnexion européenne, les renouvelables et la sécurité d'approvisionnement. Sa précédente explication des retards reste historique.",
     "certainty": "high",
     "status": "reported",
     "evidence_ids": [
+      "evidence_celtic_20261207_obrien",
+      "evidence_celtic_20261207_3",
       "evidence_0158"
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-11-03"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_0006",
@@ -146,16 +148,17 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "neutral",
-    "summary": "SECAD assure la gestion et l'accompagnement des candidatures au fonds communautaire de Celtic ; cette fonction ne vaut pas approbation déclarée du projet.",
+    "summary": "SECAD gère et accompagne le Community Benefit Fund de Celtic ; la dernière tranche est annoncée comme conditionnée aux premiers flux d'Irlande vers la France. Aucun versement final ni soutien déclaré de SECAD déduit.",
     "certainty": "high",
     "status": "reported",
     "evidence_ids": [
+      "evidence_celtic_20261207_fund",
       "evidence_0123",
       "evidence_0124"
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-11-03"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_0010",
@@ -164,16 +167,18 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "neutral",
-    "summary": "Groupes locaux bénéficiaires du Community Benefit Fund à East Cork ; la réception d'une subvention n'établit pas une position collective favorable à l'interconnexion.",
+    "summary": "Groupes locaux bénéficiaires du Community Benefit Fund à East Cork ; les remerciements de Cathal Marley et les subventions ne prouvent pas une approbation unanime. Dernière tranche conditionnée aux flux d'Irlande vers la France.",
     "certainty": "high",
     "status": "reported",
     "evidence_ids": [
+      "evidence_celtic_20261207_fund",
+      "evidence_celtic_20261207_marley",
       "evidence_0123",
       "evidence_0124"
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-11-03"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_0011",
@@ -182,10 +187,14 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "favorable",
-    "summary": "Co-porteur du projet ; responsable côté irlandais ; finance 65 % du coût final.",
+    "summary": "Co-porteur irlandais ; raccordement de Ballyadam annoncé le 3 décembre, soutien de tension attendu après essais, 44 km terrestres achevés et testés en mai. Nouvelle campagne maritime en 2027, exploitation commerciale prévue T4 2028. Répartition régulatoire des coûts antérieure : 65 % côté irlandais ; ne vaut pas budget final arrêté.",
     "certainty": "high",
     "status": "reported",
     "evidence_ids": [
+      "evidence_celtic_20261207_3",
+      "evidence_celtic_20261207_7",
+      "evidence_celtic_20261207_marine",
+      "evidence_celtic_20261207_fund",
       "evidence_0107",
       "evidence_0108",
       "evidence_0111",
@@ -206,7 +215,7 @@
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-11-03"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_0012",
@@ -215,10 +224,13 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "favorable",
-    "summary": "Co-porteur côté français.",
+    "summary": "Co-porteur français ; mise sous tension d'Ar Merzher annoncée le 3 décembre, phase d'essais en préparation de la mise en service de la station début 2027. Interconnexion commerciale prévue fin 2028. 98 km posés selon RTE en juin, 97 km selon EirGrid ; différence non arbitrée.",
     "certainty": "high",
     "status": "reported",
     "evidence_ids": [
+      "evidence_celtic_20261207_5",
+      "evidence_celtic_20261207_marine",
+      "evidence_celtic_20261207_3",
       "evidence_0104",
       "evidence_0105",
       "evidence_0106",
@@ -241,7 +253,7 @@
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-11-03"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_0013",
@@ -268,10 +280,11 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "favorable",
-    "summary": "Défend le projet comme un acte de solidarité et de souveraineté européenne.",
+    "summary": "Rémi Courtial souligne le passage en phase d'essais d'Ar Merzher, avant la mise en service de la station prévue début 2027 et celle de l'interconnexion fin 2028. Défend la coopération européenne.",
     "certainty": "high",
     "status": "reported",
     "evidence_ids": [
+      "evidence_celtic_20261207_5",
       "evidence_0106",
       "evidence_0110",
       "evidence_0114",
@@ -280,7 +293,7 @@
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-11-03"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_0015",
@@ -572,17 +585,18 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "favorable",
-    "summary": "La CRU confirme conjointement avec la CRE la poursuite de l’investissement dans Celtic et la répartition des coûts en 2022. Soutien réglementaire au financement, sans position territoriale.",
+    "summary": "La CRU et la CRE confirment la poursuite du financement en 2022. Le 18 septembre 2026, la CRU demande la prolongation des moyens de secours TEG ; le retard de Celtic constitue un facteur parmi plusieurs des risques de déficit. Les coûts TEG ne sont pas un dépassement du budget Celtic.",
     "certainty": "high",
     "status": "reported",
     "evidence_ids": [
+      "evidence_celtic_20261207_cru",
       "evidence_0144",
       "evidence_0145",
       "evidence_0165"
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-11-03"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_0031",
@@ -768,15 +782,16 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "favorable",
-    "summary": "Salue les progrès de Celtic et les investissements communautaires, et réaffirme sa volonté de poursuivre la réalisation.",
+    "summary": "Michael Behan, directeur financier d'EirGrid, salue le 28 mai 2026 l'achèvement et les essais des 44 km terrestres et la coopération des équipes, partenaires et communautés. Aucun nouveau jalon de novembre déduit de la republication.",
     "certainty": "high",
     "status": "reported",
     "evidence_ids": [
+      "evidence_celtic_20261207_7",
       "evidence_0121"
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-11-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_0042",
@@ -845,5 +860,39 @@
     "valid_from": null,
     "valid_to": null,
     "updated_at": "2026-11-03"
+  },
+  {
+    "id": "claim_actor_celtic_20261207_marley",
+    "subject_id": "actor_celtic_20261207_marley",
+    "project_id": "project_celtic",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "favorable",
+    "summary": "Directeur général d’EirGrid ; salue le 3 décembre le jalon de Ballyadam, le soutien de tension avant les échanges franco-irlandais et la coopération territoriale.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_celtic_20261207_marley"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_celtic_20261207_melvin",
+    "subject_id": "actor_celtic_20261207_melvin",
+    "project_id": "project_celtic",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "unknown",
+    "summary": "Directeur Wholesale and Security of Supply à la CRU ; défend le 18 septembre le maintien des moyens de secours temporaires pendant l'attente de capacités pérennes, dont Celtic. Aucun avis personnel sur le tracé établi.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "evidence_celtic_20261207_melvin"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
   }
 ]
